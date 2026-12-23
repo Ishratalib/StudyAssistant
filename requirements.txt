@@ -1,0 +1,11 @@
+agno
+groq
+cohere
+pgvector
+sqlalchemy[asyncio]
+psycopg[binary]
+ollama
+pypdf
+python-dotenv
+python-docx
+streamlit

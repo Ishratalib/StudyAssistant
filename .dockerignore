@@ -1,0 +1,5 @@
+study/
+.env
+uploads/
+__pycache__/
+.git/
